@@ -8,6 +8,19 @@ Diseñar e implementar un servicio backend modular en Go que aplique los princip
  Arquitectura y Principales Funcionalidades del Código
 
 El proyecto está organizado en paquetes independientes con responsabilidades bien definidas:
+ESTRUCTURA.
+streaming_oop/
+├── go.mod
+├── main.go
+├── domain/
+│   └── media.go
+├── catalog/
+│   └── repository.go
+├── streaming/
+│   └── engine.go
+└── api/
+    └── server.go
+
 domain/ (media.go) — Modelo de Dominio y Polimorfismo
 Interfaz Reproducible: Define el contrato polimórfico (GetID(), GetTitulo(), TipoContenido(), Reproducir(calidad)), permitiendo tratar películas y series de manera uniforme.
 Composición y Encapsulamiento: Las estructuras Pelicula y Serie componen una base común (MediaBase) con atributos privados y métodos getters controlados, además de propiedades específicas (director para películas; temporadas y episodios para series).
